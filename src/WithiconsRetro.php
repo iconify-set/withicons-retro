@@ -10,8 +10,17 @@ namespace IconifySet;
  */
 enum WithiconsRetro: string
 {
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:a-arrow-down */
+    case AArrowDown = 'withicons-retro:a-arrow-down';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:a-arrow-up */
+    case AArrowUp = 'withicons-retro:a-arrow-up';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:a-large-small */
     case ALargeSmall = 'withicons-retro:a-large-small';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:abacus */
+    case Abacus = 'withicons-retro:abacus';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:accessibility */
     case Accessibility = 'withicons-retro:accessibility';
@@ -36,6 +45,9 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:alarm-clock-off */
     case AlarmClockOff = 'withicons-retro:alarm-clock-off';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:alarm-clock-plus */
+    case AlarmClockPlus = 'withicons-retro:alarm-clock-plus';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:alert-circle */
     case AlertCircle = 'withicons-retro:alert-circle';
@@ -73,6 +85,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:angry */
     case Angry = 'withicons-retro:angry';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:ant */
+    case Ant = 'withicons-retro:ant';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:aperture */
     case Aperture = 'withicons-retro:aperture';
 
@@ -94,6 +109,15 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:armchair */
     case Armchair = 'withicons-retro:armchair';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:arrow-big-down */
+    case ArrowBigDown = 'withicons-retro:arrow-big-down';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:arrow-big-left */
+    case ArrowBigLeft = 'withicons-retro:arrow-big-left';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:arrow-big-right */
+    case ArrowBigRight = 'withicons-retro:arrow-big-right';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:arrow-big-up */
     case ArrowBigUp = 'withicons-retro:arrow-big-up';
 
@@ -109,6 +133,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:arrow-down-to-line */
     case ArrowDownToLine = 'withicons-retro:arrow-down-to-line';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:arrow-down-up */
+    case ArrowDownUp = 'withicons-retro:arrow-down-up';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:arrow-left */
     case ArrowLeft = 'withicons-retro:arrow-left';
 
@@ -120,6 +147,9 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:arrow-right */
     case ArrowRight = 'withicons-retro:arrow-right';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:arrow-right-left */
+    case ArrowRightLeft = 'withicons-retro:arrow-right-left';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:arrow-right-to-line */
     case ArrowRightToLine = 'withicons-retro:arrow-right-to-line';
@@ -274,6 +304,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:avatar-woman-hijab */
     case AvatarWomanHijab = 'withicons-retro:avatar-woman-hijab';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:avocado */
+    case Avocado = 'withicons-retro:avocado';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:award */
     case Award = 'withicons-retro:award';
 
@@ -298,14 +331,26 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:badge-dollar-sign */
     case BadgeDollarSign = 'withicons-retro:badge-dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:badge-help */
+    case BadgeHelp = 'withicons-retro:badge-help';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:badge-info */
     case BadgeInfo = 'withicons-retro:badge-info';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:badge-minus */
+    case BadgeMinus = 'withicons-retro:badge-minus';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:badge-percent */
     case BadgePercent = 'withicons-retro:badge-percent';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:badge-plus */
+    case BadgePlus = 'withicons-retro:badge-plus';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:badge-x */
     case BadgeX = 'withicons-retro:badge-x';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:baggage-claim */
+    case BaggageClaim = 'withicons-retro:baggage-claim';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:baguette */
     case Baguette = 'withicons-retro:baguette';
@@ -327,6 +372,9 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:banknote */
     case Banknote = 'withicons-retro:banknote';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:banknote-arrow-up */
+    case BanknoteArrowUp = 'withicons-retro:banknote-arrow-up';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:barcode */
     case Barcode = 'withicons-retro:barcode';
@@ -363,6 +411,12 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:bed */
     case Bed = 'withicons-retro:bed';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:bed-double */
+    case BedDouble = 'withicons-retro:bed-double';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:bed-single */
+    case BedSingle = 'withicons-retro:bed-single';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:bee */
     case Bee = 'withicons-retro:bee';
@@ -412,11 +466,17 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:black-cat */
     case BlackCat = 'withicons-retro:black-cat';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:blinds */
+    case Blinds = 'withicons-retro:blinds';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:blocks */
     case Blocks = 'withicons-retro:blocks';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:bluetooth */
     case Bluetooth = 'withicons-retro:bluetooth';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:bluetooth-connected */
+    case BluetoothConnected = 'withicons-retro:bluetooth-connected';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:bluetooth-off */
     case BluetoothOff = 'withicons-retro:bluetooth-off';
@@ -432,6 +492,9 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:book */
     case Book = 'withicons-retro:book';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:book-heart */
+    case BookHeart = 'withicons-retro:book-heart';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:book-marked */
     case BookMarked = 'withicons-retro:book-marked';
@@ -466,6 +529,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:boxes */
     case Boxes = 'withicons-retro:boxes';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:boxing-glove */
+    case BoxingGlove = 'withicons-retro:boxing-glove';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:braces */
     case Braces = 'withicons-retro:braces';
 
@@ -489,6 +555,9 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:briefcase-medical */
     case BriefcaseMedical = 'withicons-retro:briefcase-medical';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:bring-to-front */
+    case BringToFront = 'withicons-retro:bring-to-front';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:broom */
     case Broom = 'withicons-retro:broom';
@@ -517,11 +586,17 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:cable */
     case Cable = 'withicons-retro:cable';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:cable-car */
+    case CableCar = 'withicons-retro:cable-car';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:cactus */
     case Cactus = 'withicons-retro:cactus';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:cake */
     case Cake = 'withicons-retro:cake';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:cake-slice */
+    case CakeSlice = 'withicons-retro:cake-slice';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:calculator */
     case Calculator = 'withicons-retro:calculator';
@@ -535,8 +610,17 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:calendar-clock */
     case CalendarClock = 'withicons-retro:calendar-clock';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:calendar-cog */
+    case CalendarCog = 'withicons-retro:calendar-cog';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:calendar-dates */
+    case CalendarDates = 'withicons-retro:calendar-dates';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:calendar-days */
     case CalendarDays = 'withicons-retro:calendar-days';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:calendar-fold */
+    case CalendarFold = 'withicons-retro:calendar-fold';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:calendar-heart */
     case CalendarHeart = 'withicons-retro:calendar-heart';
@@ -565,6 +649,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:camera-off */
     case CameraOff = 'withicons-retro:camera-off';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:camera-plus */
+    case CameraPlus = 'withicons-retro:camera-plus';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:candy */
     case Candy = 'withicons-retro:candy';
 
@@ -586,6 +673,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:car-front */
     case CarFront = 'withicons-retro:car-front';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:caravan */
+    case Caravan = 'withicons-retro:caravan';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:carrot */
     case Carrot = 'withicons-retro:carrot';
 
@@ -601,8 +691,14 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:cash-register */
     case CashRegister = 'withicons-retro:cash-register';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:cassette-tape */
+    case CassetteTape = 'withicons-retro:cassette-tape';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:cast */
     case Cast = 'withicons-retro:cast';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:castle */
+    case Castle = 'withicons-retro:castle';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:cat */
     case Cat = 'withicons-retro:cat';
@@ -634,6 +730,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:chart-bar-increasing */
     case ChartBarIncreasing = 'withicons-retro:chart-bar-increasing';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:chart-bubble */
+    case ChartBubble = 'withicons-retro:chart-bubble';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:chart-candlestick */
     case ChartCandlestick = 'withicons-retro:chart-candlestick';
 
@@ -649,6 +748,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:chart-gantt */
     case ChartGantt = 'withicons-retro:chart-gantt';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:chart-histogram */
+    case ChartHistogram = 'withicons-retro:chart-histogram';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:chart-line */
     case ChartLine = 'withicons-retro:chart-line';
 
@@ -658,11 +760,20 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:chart-pie */
     case ChartPie = 'withicons-retro:chart-pie';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:chart-radar */
+    case ChartRadar = 'withicons-retro:chart-radar';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:chart-scatter */
     case ChartScatter = 'withicons-retro:chart-scatter';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:chart-spline */
     case ChartSpline = 'withicons-retro:chart-spline';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:chart-treemap */
+    case ChartTreemap = 'withicons-retro:chart-treemap';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:chart-waterfall */
+    case ChartWaterfall = 'withicons-retro:chart-waterfall';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:check */
     case Check = 'withicons-retro:check';
@@ -717,6 +828,9 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:chevrons-up-down */
     case ChevronsUpDown = 'withicons-retro:chevrons-up-down';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:chili */
+    case Chili = 'withicons-retro:chili';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:chinese-knot */
     case ChineseKnot = 'withicons-retro:chinese-knot';
@@ -823,6 +937,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:clock-check */
     case ClockCheck = 'withicons-retro:clock-check';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:clock-plus */
+    case ClockPlus = 'withicons-retro:clock-plus';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:close */
     case Close = 'withicons-retro:close';
 
@@ -853,8 +970,14 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:cloud-lightning */
     case CloudLightning = 'withicons-retro:cloud-lightning';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:cloud-lock */
+    case CloudLock = 'withicons-retro:cloud-lock';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:cloud-moon */
     case CloudMoon = 'withicons-retro:cloud-moon';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:cloud-moon-rain */
+    case CloudMoonRain = 'withicons-retro:cloud-moon-rain';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:cloud-off */
     case CloudOff = 'withicons-retro:cloud-off';
@@ -913,6 +1036,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:contact */
     case Contact = 'withicons-retro:contact';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:contact-round */
+    case ContactRound = 'withicons-retro:contact-round';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:contactless */
     case Contactless = 'withicons-retro:contactless';
 
@@ -934,6 +1060,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:copy-check */
     case CopyCheck = 'withicons-retro:copy-check';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:copy-plus */
+    case CopyPlus = 'withicons-retro:copy-plus';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:corner-down-left */
     case CornerDownLeft = 'withicons-retro:corner-down-left';
 
@@ -945,6 +1074,9 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:corner-up-right */
     case CornerUpRight = 'withicons-retro:corner-up-right';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:cow */
+    case Cow = 'withicons-retro:cow';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:cpu */
     case Cpu = 'withicons-retro:cpu';
@@ -969,6 +1101,9 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:crown */
     case Crown = 'withicons-retro:crown';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:crutch */
+    case Crutch = 'withicons-retro:crutch';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:crystal-ball */
     case CrystalBall = 'withicons-retro:crystal-ball';
@@ -1021,17 +1156,26 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:dollar-sign */
     case DollarSign = 'withicons-retro:dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:dolphin */
+    case Dolphin = 'withicons-retro:dolphin';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:donut */
     case Donut = 'withicons-retro:donut';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:door-closed */
     case DoorClosed = 'withicons-retro:door-closed';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:door-lock */
+    case DoorLock = 'withicons-retro:door-lock';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:door-open */
     case DoorOpen = 'withicons-retro:door-open';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:download */
     case Download = 'withicons-retro:download';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:drafting-compass */
+    case DraftingCompass = 'withicons-retro:drafting-compass';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:drag-handle */
     case DragHandle = 'withicons-retro:drag-handle';
@@ -1047,6 +1191,9 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:droplet */
     case Droplet = 'withicons-retro:droplet';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:droplet-off */
+    case DropletOff = 'withicons-retro:droplet-off';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:droplets */
     case Droplets = 'withicons-retro:droplets';
@@ -1068,6 +1215,12 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:egg */
     case Egg = 'withicons-retro:egg';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:egg-fried */
+    case EggFried = 'withicons-retro:egg-fried';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:elephant */
+    case Elephant = 'withicons-retro:elephant';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:eraser */
     case Eraser = 'withicons-retro:eraser';
@@ -1105,6 +1258,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:fence */
     case Fence = 'withicons-retro:fence';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:ferris-wheel */
+    case FerrisWheel = 'withicons-retro:ferris-wheel';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:file */
     case File = 'withicons-retro:file';
 
@@ -1113,6 +1269,12 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:file-audio */
     case FileAudio = 'withicons-retro:file-audio';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:file-badge */
+    case FileBadge = 'withicons-retro:file-badge';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:file-box */
+    case FileBox = 'withicons-retro:file-box';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:file-chart */
     case FileChart = 'withicons-retro:file-chart';
@@ -1135,6 +1297,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:file-down */
     case FileDown = 'withicons-retro:file-down';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:file-heart */
+    case FileHeart = 'withicons-retro:file-heart';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:file-image */
     case FileImage = 'withicons-retro:file-image';
 
@@ -1143,6 +1308,9 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:file-json */
     case FileJson = 'withicons-retro:file-json';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:file-key */
+    case FileKey = 'withicons-retro:file-key';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:file-lock */
     case FileLock = 'withicons-retro:file-lock';
@@ -1165,17 +1333,32 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:file-question */
     case FileQuestion = 'withicons-retro:file-question';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:file-scan */
+    case FileScan = 'withicons-retro:file-scan';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:file-search */
     case FileSearch = 'withicons-retro:file-search';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:file-signature */
+    case FileSignature = 'withicons-retro:file-signature';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:file-spreadsheet */
     case FileSpreadsheet = 'withicons-retro:file-spreadsheet';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:file-symlink */
+    case FileSymlink = 'withicons-retro:file-symlink';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:file-terminal */
+    case FileTerminal = 'withicons-retro:file-terminal';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:file-text */
     case FileText = 'withicons-retro:file-text';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:file-up */
     case FileUp = 'withicons-retro:file-up';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:file-user */
+    case FileUser = 'withicons-retro:file-user';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:file-video */
     case FileVideo = 'withicons-retro:file-video';
@@ -1201,6 +1384,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:fingerprint */
     case Fingerprint = 'withicons-retro:fingerprint';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:fire-extinguisher */
+    case FireExtinguisher = 'withicons-retro:fire-extinguisher';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:firecracker */
     case Firecracker = 'withicons-retro:firecracker';
 
@@ -1212,6 +1398,9 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:fish */
     case Fish = 'withicons-retro:fish';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:fishing-rod */
+    case FishingRod = 'withicons-retro:fishing-rod';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:flag */
     case Flag = 'withicons-retro:flag';
@@ -1231,20 +1420,53 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:flask-conical */
     case FlaskConical = 'withicons-retro:flask-conical';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:flask-round */
+    case FlaskRound = 'withicons-retro:flask-round';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:flip-horizontal */
     case FlipHorizontal = 'withicons-retro:flip-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:flower */
     case Flower = 'withicons-retro:flower';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:flower-2 */
+    case Flower_2 = 'withicons-retro:flower-2';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:folder */
     case Folder = 'withicons-retro:folder';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:folder-archive */
+    case FolderArchive = 'withicons-retro:folder-archive';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:folder-check */
     case FolderCheck = 'withicons-retro:folder-check';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:folder-closed */
+    case FolderClosed = 'withicons-retro:folder-closed';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:folder-code */
+    case FolderCode = 'withicons-retro:folder-code';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:folder-cog */
+    case FolderCog = 'withicons-retro:folder-cog';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:folder-down */
     case FolderDown = 'withicons-retro:folder-down';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:folder-git */
+    case FolderGit = 'withicons-retro:folder-git';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:folder-heart */
+    case FolderHeart = 'withicons-retro:folder-heart';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:folder-input */
+    case FolderInput = 'withicons-retro:folder-input';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:folder-kanban */
+    case FolderKanban = 'withicons-retro:folder-kanban';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:folder-key */
+    case FolderKey = 'withicons-retro:folder-key';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:folder-lock */
     case FolderLock = 'withicons-retro:folder-lock';
@@ -1255,11 +1477,20 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:folder-open */
     case FolderOpen = 'withicons-retro:folder-open';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:folder-output */
+    case FolderOutput = 'withicons-retro:folder-output';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:folder-pen */
+    case FolderPen = 'withicons-retro:folder-pen';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:folder-plus */
     case FolderPlus = 'withicons-retro:folder-plus';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:folder-search */
     case FolderSearch = 'withicons-retro:folder-search';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:folder-sync */
+    case FolderSync = 'withicons-retro:folder-sync';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:folder-tree */
     case FolderTree = 'withicons-retro:folder-tree';
@@ -1279,8 +1510,14 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:footprints */
     case Footprints = 'withicons-retro:footprints';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:forklift */
+    case Forklift = 'withicons-retro:forklift';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:forward */
     case Forward = 'withicons-retro:forward';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:french-fries */
+    case FrenchFries = 'withicons-retro:french-fries';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:frown */
     case Frown = 'withicons-retro:frown';
@@ -1320,6 +1557,9 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:git-branch-plus */
     case GitBranchPlus = 'withicons-retro:git-branch-plus';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:git-cherry-pick */
+    case GitCherryPick = 'withicons-retro:git-cherry-pick';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:git-commit */
     case GitCommit = 'withicons-retro:git-commit';
@@ -1372,6 +1612,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:grid-2x2 */
     case Grid_2x2 = 'withicons-retro:grid-2x2';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:grid-3x3 */
+    case Grid_3x3 = 'withicons-retro:grid-3x3';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:grip-horizontal */
     case GripHorizontal = 'withicons-retro:grip-horizontal';
 
@@ -1380,6 +1623,9 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:gulal */
     case Gulal = 'withicons-retro:gulal';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:ham */
+    case Ham = 'withicons-retro:ham';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:hammer */
     case Hammer = 'withicons-retro:hammer';
@@ -1390,8 +1636,20 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:hand-coins */
     case HandCoins = 'withicons-retro:hand-coins';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:hand-grab */
+    case HandGrab = 'withicons-retro:hand-grab';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:hand-heart */
     case HandHeart = 'withicons-retro:hand-heart';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:hand-helping */
+    case HandHelping = 'withicons-retro:hand-helping';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:hand-metal */
+    case HandMetal = 'withicons-retro:hand-metal';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:hand-sanitizer */
+    case HandSanitizer = 'withicons-retro:hand-sanitizer';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:handshake */
     case Handshake = 'withicons-retro:handshake';
@@ -1419,6 +1677,9 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:heading-3 */
     case Heading_3 = 'withicons-retro:heading-3';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:heading-4 */
+    case Heading_4 = 'withicons-retro:heading-4';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:headphones */
     case Headphones = 'withicons-retro:headphones';
@@ -1471,6 +1732,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:history */
     case History = 'withicons-retro:history';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:hockey */
+    case Hockey = 'withicons-retro:hockey';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:holi-splash */
     case HoliSplash = 'withicons-retro:holi-splash';
 
@@ -1483,8 +1747,14 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:hospital */
     case Hospital = 'withicons-retro:hospital';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:hospital-bed */
+    case HospitalBed = 'withicons-retro:hospital-bed';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:hot-cocoa */
     case HotCocoa = 'withicons-retro:hot-cocoa';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:hot-dog */
+    case HotDog = 'withicons-retro:hot-dog';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:hotel */
     case Hotel = 'withicons-retro:hotel';
@@ -1501,20 +1771,35 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:ice-cream */
     case IceCream = 'withicons-retro:ice-cream';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:ice-cream-bowl */
+    case IceCreamBowl = 'withicons-retro:ice-cream-bowl';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:id-card */
     case IdCard = 'withicons-retro:id-card';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:image */
     case Image = 'withicons-retro:image';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:image-down */
+    case ImageDown = 'withicons-retro:image-down';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:image-minus */
+    case ImageMinus = 'withicons-retro:image-minus';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:image-off */
     case ImageOff = 'withicons-retro:image-off';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:image-play */
+    case ImagePlay = 'withicons-retro:image-play';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:image-plus */
     case ImagePlus = 'withicons-retro:image-plus';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:image-sparkles */
     case ImageSparkles = 'withicons-retro:image-sparkles';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:image-up */
+    case ImageUp = 'withicons-retro:image-up';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:images */
     case Images = 'withicons-retro:images';
@@ -1537,6 +1822,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:info-circle */
     case InfoCircle = 'withicons-retro:info-circle';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:iron */
+    case Iron = 'withicons-retro:iron';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:italic */
     case Italic = 'withicons-retro:italic';
 
@@ -1558,14 +1846,23 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:kanban */
     case Kanban = 'withicons-retro:kanban';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:kayak */
+    case Kayak = 'withicons-retro:kayak';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:key */
     case Key = 'withicons-retro:key';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:key-round */
     case KeyRound = 'withicons-retro:key-round';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:key-square */
+    case KeySquare = 'withicons-retro:key-square';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:keyboard */
     case Keyboard = 'withicons-retro:keyboard';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:keyboard-off */
+    case KeyboardOff = 'withicons-retro:keyboard-off';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:kite */
     case Kite = 'withicons-retro:kite';
@@ -1573,11 +1870,20 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:laddoo */
     case Laddoo = 'withicons-retro:laddoo';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:ladybug */
+    case Ladybug = 'withicons-retro:ladybug';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:lamp */
     case Lamp = 'withicons-retro:lamp';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:lamp-ceiling */
+    case LampCeiling = 'withicons-retro:lamp-ceiling';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:lamp-desk */
     case LampDesk = 'withicons-retro:lamp-desk';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:lamp-floor */
+    case LampFloor = 'withicons-retro:lamp-floor';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:landmark */
     case Landmark = 'withicons-retro:landmark';
@@ -1606,11 +1912,17 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:layout-list */
     case LayoutList = 'withicons-retro:layout-list';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:layout-panel-left */
+    case LayoutPanelLeft = 'withicons-retro:layout-panel-left';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:layout-template */
     case LayoutTemplate = 'withicons-retro:layout-template';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:leaf */
     case Leaf = 'withicons-retro:leaf';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:leafy-green */
+    case LeafyGreen = 'withicons-retro:leafy-green';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:library */
     case Library = 'withicons-retro:library';
@@ -1623,6 +1935,9 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:lightbulb-off */
     case LightbulbOff = 'withicons-retro:lightbulb-off';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:lighthouse */
+    case Lighthouse = 'withicons-retro:lighthouse';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:link */
     case Link = 'withicons-retro:link';
@@ -1639,6 +1954,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:list-checks */
     case ListChecks = 'withicons-retro:list-checks';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:list-collapse */
+    case ListCollapse = 'withicons-retro:list-collapse';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:list-filter */
     case ListFilter = 'withicons-retro:list-filter';
 
@@ -1654,11 +1972,17 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:list-plus */
     case ListPlus = 'withicons-retro:list-plus';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:list-start */
+    case ListStart = 'withicons-retro:list-start';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:list-todo */
     case ListTodo = 'withicons-retro:list-todo';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:list-tree */
     case ListTree = 'withicons-retro:list-tree';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:list-video */
+    case ListVideo = 'withicons-retro:list-video';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:list-x */
     case ListX = 'withicons-retro:list-x';
@@ -1668,6 +1992,9 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:loader-circle */
     case LoaderCircle = 'withicons-retro:loader-circle';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:loader-pinwheel */
+    case LoaderPinwheel = 'withicons-retro:loader-pinwheel';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:locate-fixed */
     case LocateFixed = 'withicons-retro:locate-fixed';
@@ -1711,6 +2038,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:lunar-drum */
     case LunarDrum = 'withicons-retro:lunar-drum';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:lungs */
+    case Lungs = 'withicons-retro:lungs';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:magnet */
     case Magnet = 'withicons-retro:magnet';
 
@@ -1750,11 +2080,17 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:map-pin-check */
     case MapPinCheck = 'withicons-retro:map-pin-check';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:map-pin-house */
+    case MapPinHouse = 'withicons-retro:map-pin-house';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:map-pin-off */
     case MapPinOff = 'withicons-retro:map-pin-off';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:map-pin-plus */
     case MapPinPlus = 'withicons-retro:map-pin-plus';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:map-pinned */
+    case MapPinned = 'withicons-retro:map-pinned';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:marigold */
     case Marigold = 'withicons-retro:marigold';
@@ -1774,6 +2110,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:megaphone */
     case Megaphone = 'withicons-retro:megaphone';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:megaphone-off */
+    case MegaphoneOff = 'withicons-retro:megaphone-off';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:meh */
     case Meh = 'withicons-retro:meh';
 
@@ -1792,11 +2131,23 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:message-circle-more */
     case MessageCircleMore = 'withicons-retro:message-circle-more';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:message-circle-off */
+    case MessageCircleOff = 'withicons-retro:message-circle-off';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:message-circle-plus */
     case MessageCirclePlus = 'withicons-retro:message-circle-plus';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:message-circle-question */
     case MessageCircleQuestion = 'withicons-retro:message-circle-question';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:message-circle-reply */
+    case MessageCircleReply = 'withicons-retro:message-circle-reply';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:message-circle-warning */
+    case MessageCircleWarning = 'withicons-retro:message-circle-warning';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:message-circle-x */
+    case MessageCircleX = 'withicons-retro:message-circle-x';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:message-square */
     case MessageSquare = 'withicons-retro:message-square';
@@ -1807,8 +2158,17 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:message-square-dot */
     case MessageSquareDot = 'withicons-retro:message-square-dot';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:message-square-heart */
+    case MessageSquareHeart = 'withicons-retro:message-square-heart';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:message-square-more */
+    case MessageSquareMore = 'withicons-retro:message-square-more';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:message-square-plus */
     case MessageSquarePlus = 'withicons-retro:message-square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:message-square-quote */
+    case MessageSquareQuote = 'withicons-retro:message-square-quote';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:message-square-text */
     case MessageSquareText = 'withicons-retro:message-square-text';
@@ -1821,6 +2181,12 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:messages */
     case Messages = 'withicons-retro:messages';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:messages-square */
+    case MessagesSquare = 'withicons-retro:messages-square';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:mic-2 */
+    case Mic_2 = 'withicons-retro:mic-2';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:mic-vocal */
     case MicVocal = 'withicons-retro:mic-vocal';
@@ -1861,11 +2227,20 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:monitor */
     case Monitor = 'withicons-retro:monitor';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:monitor-check */
+    case MonitorCheck = 'withicons-retro:monitor-check';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:monitor-off */
     case MonitorOff = 'withicons-retro:monitor-off';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:monitor-play */
+    case MonitorPlay = 'withicons-retro:monitor-play';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:monitor-smartphone */
     case MonitorSmartphone = 'withicons-retro:monitor-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:monitor-speaker */
+    case MonitorSpeaker = 'withicons-retro:monitor-speaker';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:moon */
     case Moon = 'withicons-retro:moon';
@@ -1900,6 +2275,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:move */
     case Move = 'withicons-retro:move';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:move-diagonal */
+    case MoveDiagonal = 'withicons-retro:move-diagonal';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:mushroom */
     case Mushroom = 'withicons-retro:mushroom';
 
@@ -1908,6 +2286,9 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:music-note */
     case MusicNote = 'withicons-retro:music-note';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:music-off */
+    case MusicOff = 'withicons-retro:music-off';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:navigation */
     case Navigation = 'withicons-retro:navigation';
@@ -1942,6 +2323,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:octagon-x */
     case OctagonX = 'withicons-retro:octagon-x';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:octopus */
+    case Octopus = 'withicons-retro:octopus';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:oven */
     case Oven = 'withicons-retro:oven';
 
@@ -1956,6 +2340,9 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:package-plus */
     case PackagePlus = 'withicons-retro:package-plus';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:package-search */
+    case PackageSearch = 'withicons-retro:package-search';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:package-x */
     case PackageX = 'withicons-retro:package-x';
@@ -1983,6 +2370,9 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:panel-bottom */
     case PanelBottom = 'withicons-retro:panel-bottom';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:panel-left */
+    case PanelLeft = 'withicons-retro:panel-left';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:panel-left-close */
     case PanelLeftClose = 'withicons-retro:panel-left-close';
@@ -2026,8 +2416,14 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:paw-print */
     case PawPrint = 'withicons-retro:paw-print';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:peach */
+    case Peach = 'withicons-retro:peach';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:peacock-feather */
     case PeacockFeather = 'withicons-retro:peacock-feather';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:pear */
+    case Pear = 'withicons-retro:pear';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:pen-line */
     case PenLine = 'withicons-retro:pen-line';
@@ -2038,11 +2434,20 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:pencil */
     case Pencil = 'withicons-retro:pencil';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:pencil-off */
+    case PencilOff = 'withicons-retro:pencil-off';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:pencil-ruler */
     case PencilRuler = 'withicons-retro:pencil-ruler';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:percent */
     case Percent = 'withicons-retro:percent';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:person-cycling */
+    case PersonCycling = 'withicons-retro:person-cycling';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:person-dancing */
+    case PersonDancing = 'withicons-retro:person-dancing';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:person-running */
     case PersonRunning = 'withicons-retro:person-running';
@@ -2052,6 +2457,9 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:person-swimming */
     case PersonSwimming = 'withicons-retro:person-swimming';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:person-walking */
+    case PersonWalking = 'withicons-retro:person-walking';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:phone */
     case Phone = 'withicons-retro:phone';
@@ -2073,6 +2481,9 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:phone-outgoing */
     case PhoneOutgoing = 'withicons-retro:phone-outgoing';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:phone-plus */
+    case PhonePlus = 'withicons-retro:phone-plus';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:piano */
     case Piano = 'withicons-retro:piano';
@@ -2104,6 +2515,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:pin-off */
     case PinOff = 'withicons-retro:pin-off';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:pinata */
+    case Pinata = 'withicons-retro:pinata';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:pipette */
     case Pipette = 'withicons-retro:pipette';
 
@@ -2134,6 +2548,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:plum-blossom */
     case PlumBlossom = 'withicons-retro:plum-blossom';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:plumbob */
+    case Plumbob = 'withicons-retro:plumbob';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:plus */
     case Plus = 'withicons-retro:plus';
 
@@ -2149,6 +2566,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:popcorn */
     case Popcorn = 'withicons-retro:popcorn';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:postcard */
+    case Postcard = 'withicons-retro:postcard';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:potted-plant */
     case PottedPlant = 'withicons-retro:potted-plant';
 
@@ -2161,8 +2581,14 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:presentation */
     case Presentation = 'withicons-retro:presentation';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:pretzel */
+    case Pretzel = 'withicons-retro:pretzel';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:printer */
     case Printer = 'withicons-retro:printer';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:printer-check */
+    case PrinterCheck = 'withicons-retro:printer-check';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:projector */
     case Projector = 'withicons-retro:projector';
@@ -2200,6 +2626,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:rangoli-pattern */
     case RangoliPattern = 'withicons-retro:rangoli-pattern';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:rat */
+    case Rat = 'withicons-retro:rat';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:receipt */
     case Receipt = 'withicons-retro:receipt';
 
@@ -2220,6 +2649,9 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:redo */
     case Redo = 'withicons-retro:redo';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:redo-2 */
+    case Redo_2 = 'withicons-retro:redo-2';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:refresh */
     case Refresh = 'withicons-retro:refresh';
@@ -2263,6 +2695,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:rocket */
     case Rocket = 'withicons-retro:rocket';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:roller-coaster */
+    case RollerCoaster = 'withicons-retro:roller-coaster';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:rolling-pin */
     case RollingPin = 'withicons-retro:rolling-pin';
 
@@ -2271,6 +2706,9 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:rose-bouquet */
     case RoseBouquet = 'withicons-retro:rose-bouquet';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:rotate-3d */
+    case Rotate_3d = 'withicons-retro:rotate-3d';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:rotate-ccw */
     case RotateCcw = 'withicons-retro:rotate-ccw';
@@ -2289,6 +2727,9 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:rss */
     case Rss = 'withicons-retro:rss';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:rugby */
+    case Rugby = 'withicons-retro:rugby';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:ruler */
     case Ruler = 'withicons-retro:ruler';
@@ -2332,6 +2773,12 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:scan-face */
     case ScanFace = 'withicons-retro:scan-face';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:scan-line */
+    case ScanLine = 'withicons-retro:scan-line';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:scan-qr-code */
+    case ScanQrCode = 'withicons-retro:scan-qr-code';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:scan-search */
     case ScanSearch = 'withicons-retro:scan-search';
 
@@ -2346,6 +2793,9 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:screen-share */
     case ScreenShare = 'withicons-retro:screen-share';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:screen-share-off */
+    case ScreenShareOff = 'withicons-retro:screen-share-off';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:screwdriver */
     case Screwdriver = 'withicons-retro:screwdriver';
@@ -2368,11 +2818,17 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:send-horizontal */
     case SendHorizontal = 'withicons-retro:send-horizontal';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:send-to-back */
+    case SendToBack = 'withicons-retro:send-to-back';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:server */
     case Server = 'withicons-retro:server';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:server-cog */
     case ServerCog = 'withicons-retro:server-cog';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:server-crash */
+    case ServerCrash = 'withicons-retro:server-crash';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:server-off */
     case ServerOff = 'withicons-retro:server-off';
@@ -2401,8 +2857,14 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:shield-alert */
     case ShieldAlert = 'withicons-retro:shield-alert';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:shield-ban */
+    case ShieldBan = 'withicons-retro:shield-ban';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:shield-check */
     case ShieldCheck = 'withicons-retro:shield-check';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:shield-ellipsis */
+    case ShieldEllipsis = 'withicons-retro:shield-ellipsis';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:shield-half */
     case ShieldHalf = 'withicons-retro:shield-half';
@@ -2428,6 +2890,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:shirt */
     case Shirt = 'withicons-retro:shirt';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:shoe */
+    case Shoe = 'withicons-retro:shoe';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:shopping-bag */
     case ShoppingBag = 'withicons-retro:shopping-bag';
 
@@ -2440,11 +2905,17 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:shopping-cart-plus */
     case ShoppingCartPlus = 'withicons-retro:shopping-cart-plus';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:shopping-cart-x */
+    case ShoppingCartX = 'withicons-retro:shopping-cart-x';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:shovel */
     case Shovel = 'withicons-retro:shovel';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:shower-head */
     case ShowerHead = 'withicons-retro:shower-head';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:shrimp */
+    case Shrimp = 'withicons-retro:shrimp';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:shuffle */
     case Shuffle = 'withicons-retro:shuffle';
@@ -2458,14 +2929,26 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:signal */
     case Signal = 'withicons-retro:signal';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:signal-high */
+    case SignalHigh = 'withicons-retro:signal-high';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:signal-zero */
+    case SignalZero = 'withicons-retro:signal-zero';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:signature */
     case Signature = 'withicons-retro:signature';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:signpost */
     case Signpost = 'withicons-retro:signpost';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:sim-card */
+    case SimCard = 'withicons-retro:sim-card';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:siren */
     case Siren = 'withicons-retro:siren';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:skateboard */
+    case Skateboard = 'withicons-retro:skateboard';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:skip-back */
     case SkipBack = 'withicons-retro:skip-back';
@@ -2485,11 +2968,17 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:sliders */
     case Sliders = 'withicons-retro:sliders';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:sliders-horizontal */
+    case SlidersHorizontal = 'withicons-retro:sliders-horizontal';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:smartphone */
     case Smartphone = 'withicons-retro:smartphone';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:smartphone-charging */
     case SmartphoneCharging = 'withicons-retro:smartphone-charging';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:smartphone-lock */
+    case SmartphoneLock = 'withicons-retro:smartphone-lock';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:smartphone-message */
     case SmartphoneMessage = 'withicons-retro:smartphone-message';
@@ -2500,8 +2989,17 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:smile-plus */
     case SmilePlus = 'withicons-retro:smile-plus';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:snail */
+    case Snail = 'withicons-retro:snail';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:snake */
+    case Snake = 'withicons-retro:snake';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:snow-globe */
     case SnowGlobe = 'withicons-retro:snow-globe';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:snowboard */
+    case Snowboard = 'withicons-retro:snowboard';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:snowflake */
     case Snowflake = 'withicons-retro:snowflake';
@@ -2542,6 +3040,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:split */
     case Split = 'withicons-retro:split';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:spray-can */
+    case SprayCan = 'withicons-retro:spray-can';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:sprout */
     case Sprout = 'withicons-retro:sprout';
 
@@ -2563,14 +3064,23 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:square-minus */
     case SquareMinus = 'withicons-retro:square-minus';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:square-play */
+    case SquarePlay = 'withicons-retro:square-play';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:square-plus */
     case SquarePlus = 'withicons-retro:square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:square-split-horizontal */
+    case SquareSplitHorizontal = 'withicons-retro:square-split-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:square-terminal */
     case SquareTerminal = 'withicons-retro:square-terminal';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:square-x */
     case SquareX = 'withicons-retro:square-x';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:squirrel */
+    case Squirrel = 'withicons-retro:squirrel';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:stamp */
     case Stamp = 'withicons-retro:stamp';
@@ -2617,6 +3127,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:sun-moon */
     case SunMoon = 'withicons-retro:sun-moon';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:sun-snow */
+    case SunSnow = 'withicons-retro:sun-snow';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:sunrise */
     case Sunrise = 'withicons-retro:sunrise';
 
@@ -2625,6 +3138,9 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:superscript */
     case Superscript = 'withicons-retro:superscript';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:surfboard */
+    case Surfboard = 'withicons-retro:surfboard';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:surprised */
     case Surprised = 'withicons-retro:surprised';
@@ -2649,6 +3165,12 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:tablet */
     case Tablet = 'withicons-retro:tablet';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:tablet-smartphone */
+    case TabletSmartphone = 'withicons-retro:tablet-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:taco */
+    case Taco = 'withicons-retro:taco';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:tag */
     case Tag = 'withicons-retro:tag';
@@ -2686,6 +3208,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:text-cursor-input */
     case TextCursorInput = 'withicons-retro:text-cursor-input';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:text-quote */
+    case TextQuote = 'withicons-retro:text-quote';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:text-search */
     case TextSearch = 'withicons-retro:text-search';
 
@@ -2713,8 +3238,14 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:ticket */
     case Ticket = 'withicons-retro:ticket';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:ticket-check */
+    case TicketCheck = 'withicons-retro:ticket-check';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:ticket-percent */
     case TicketPercent = 'withicons-retro:ticket-percent';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:tickets-plane */
+    case TicketsPlane = 'withicons-retro:tickets-plane';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:timer */
     case Timer = 'withicons-retro:timer';
@@ -2725,8 +3256,14 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:timer-reset */
     case TimerReset = 'withicons-retro:timer-reset';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:toaster */
+    case Toaster = 'withicons-retro:toaster';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:toggle */
     case Toggle = 'withicons-retro:toggle';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:toggle-right */
+    case ToggleRight = 'withicons-retro:toggle-right';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:toilet */
     case Toilet = 'withicons-retro:toilet';
@@ -2749,6 +3286,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:tornado */
     case Tornado = 'withicons-retro:tornado';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:tractor */
+    case Tractor = 'withicons-retro:tractor';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:traffic-cone */
     case TrafficCone = 'withicons-retro:traffic-cone';
 
@@ -2758,11 +3298,17 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:train */
     case Train = 'withicons-retro:train';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:tram-front */
+    case TramFront = 'withicons-retro:tram-front';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:trash */
     case Trash = 'withicons-retro:trash';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:trash-2 */
     case Trash_2 = 'withicons-retro:trash-2';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:trash-x */
+    case TrashX = 'withicons-retro:trash-x';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:tree-deciduous */
     case TreeDeciduous = 'withicons-retro:tree-deciduous';
@@ -2779,6 +3325,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:trending-up */
     case TrendingUp = 'withicons-retro:trending-up';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:trending-up-down */
+    case TrendingUpDown = 'withicons-retro:trending-up-down';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:triangle */
     case Triangle = 'withicons-retro:triangle';
 
@@ -2788,11 +3337,17 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:truck */
     case Truck = 'withicons-retro:truck';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:trumpet */
+    case Trumpet = 'withicons-retro:trumpet';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:turtle */
     case Turtle = 'withicons-retro:turtle';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:tv */
     case Tv = 'withicons-retro:tv';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:tv-minimal */
+    case TvMinimal = 'withicons-retro:tv-minimal';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:type */
     case Type = 'withicons-retro:type';
@@ -2800,11 +3355,17 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:umbrella */
     case Umbrella = 'withicons-retro:umbrella';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:umbrella-off */
+    case UmbrellaOff = 'withicons-retro:umbrella-off';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:underline */
     case Underline = 'withicons-retro:underline';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:undo */
     case Undo = 'withicons-retro:undo';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:undo-2 */
+    case Undo_2 = 'withicons-retro:undo-2';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:ungroup */
     case Ungroup = 'withicons-retro:ungroup';
@@ -2842,6 +3403,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:user-heart */
     case UserHeart = 'withicons-retro:user-heart';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:user-key */
+    case UserKey = 'withicons-retro:user-key';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:user-lock */
     case UserLock = 'withicons-retro:user-lock';
 
@@ -2856,6 +3420,12 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:user-round */
     case UserRound = 'withicons-retro:user-round';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:user-round-check */
+    case UserRoundCheck = 'withicons-retro:user-round-check';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:user-round-plus */
+    case UserRoundPlus = 'withicons-retro:user-round-plus';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:user-search */
     case UserSearch = 'withicons-retro:user-search';
@@ -2875,11 +3445,17 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:users-round */
     case UsersRound = 'withicons-retro:users-round';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:users-x */
+    case UsersX = 'withicons-retro:users-x';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:utensils */
     case Utensils = 'withicons-retro:utensils';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:utensils-crossed */
     case UtensilsCrossed = 'withicons-retro:utensils-crossed';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:vacuum */
+    case Vacuum = 'withicons-retro:vacuum';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:variable */
     case Variable = 'withicons-retro:variable';
@@ -2899,11 +3475,17 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:video-plus */
     case VideoPlus = 'withicons-retro:video-plus';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:violin */
+    case Violin = 'withicons-retro:violin';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:virus */
     case Virus = 'withicons-retro:virus';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:voicemail */
     case Voicemail = 'withicons-retro:voicemail';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:volcano */
+    case Volcano = 'withicons-retro:volcano';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:volleyball */
     case Volleyball = 'withicons-retro:volleyball';
@@ -2920,11 +3502,17 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:vr-headset */
     case VrHeadset = 'withicons-retro:vr-headset';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:walkie-talkie */
+    case WalkieTalkie = 'withicons-retro:walkie-talkie';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:wallet */
     case Wallet = 'withicons-retro:wallet';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:wallet-cards */
     case WalletCards = 'withicons-retro:wallet-cards';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:wallet-minimal */
+    case WalletMinimal = 'withicons-retro:wallet-minimal';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:wand */
     case Wand = 'withicons-retro:wand';
@@ -2944,6 +3532,9 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:water-balloon */
     case WaterBalloon = 'withicons-retro:water-balloon';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:watermelon */
+    case Watermelon = 'withicons-retro:watermelon';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:waves */
     case Waves = 'withicons-retro:waves';
 
@@ -2956,8 +3547,14 @@ enum WithiconsRetro: string
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:weight */
     case Weight = 'withicons-retro:weight';
 
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:whale */
+    case Whale = 'withicons-retro:whale';
+
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:wheat */
     case Wheat = 'withicons-retro:wheat';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:whistle */
+    case Whistle = 'withicons-retro:whistle';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:wifi */
     case Wifi = 'withicons-retro:wifi';
@@ -2982,6 +3579,9 @@ enum WithiconsRetro: string
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:workflow */
     case Workflow = 'withicons-retro:workflow';
+
+    /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:worm */
+    case Worm = 'withicons-retro:worm';
 
     /** @see https://icones.js.org/collection/withicons-retro?icon=withicons-retro:worried */
     case Worried = 'withicons-retro:worried';
